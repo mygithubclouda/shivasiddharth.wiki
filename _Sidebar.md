@@ -1,0 +1,1 @@
+https://github.com/bjoerke/HM-10-Firmware.wiki.git
